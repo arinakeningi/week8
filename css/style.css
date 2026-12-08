@@ -94,6 +94,7 @@ header h1 {
     object-fit: cover;
     object-position: 50% 50%;
     display: block;
+    transition: opacity 0.5s ease-in-out;
 }
 
 
